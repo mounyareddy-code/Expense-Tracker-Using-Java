@@ -1,0 +1,50 @@
+Food,140.0,2025-12-10,Dinner
+Food,120.0,2025-11-14,Lunch at cafe
+Transport,50.0,2025-11-13,Bus ticket
+Movie,200.0,2025-11-12,Movie night
+Transport,60.0,2025-12-08,Taxi fare
+Groceries,250.0,2025-12-05,Weekly groceries
+Entertainment,200.0,2025-12-12,Movie night
+Utilities,150.0,2025-12-01,Electricity bill
+Food,120.0,2025-11-30,Lunch at cafe
+Transport,50.0,2025-11-28,Bus ticket
+Groceries,300.0,2025-11-25,Weekly groceries
+Entertainment,180.0,2025-11-27,Concert
+Food,130.0,2025-11-20,Dinner with friends
+Food,110.0,2025-12-15,Breakfast at cafe
+Transport,45.0,2025-12-16,Metro pass
+Groceries,275.0,2025-12-18,Weekly groceries
+Entertainment,220.0,2025-12-20,Theater play
+Utilities,160.0,2025-12-22,Water bill
+Food,135.0,2025-12-25,Christmas dinner
+Transport,55.0,2025-12-28,Uber ride
+Groceries,290.0,2025-12-30,Monthly groceries
+Entertainment,210.0,2025-12-31,New Year party
+Food,125.0,2025-12-05,Lunch with friends
+Food,115.0,2025-11-15,Breakfast at diner
+Transport,40.0,2025-11-16,Bus ticket
+Groceries,280.0,2025-11-17,Weekly groceries
+Entertainment,190.0,2025-11-18,Concert ticket
+Utilities,155.0,2025-11-19,Gas bill
+Food,125.0,2025-11-21,Lunch with colleagues
+Transport,60.0,2025-11-22,Taxi fare
+Groceries,300.0,2025-11-23,Weekly groceries
+Entertainment,175.0,2025-11-24,Movie night
+Food,130.0,2025-11-26,Dinner at restaurant
+Transport,50.0,2025-11-29,Bus ticket
+Food,140.0,2025-12-02,Dinner with family
+Transport,55.0,2025-12-03,Uber ride
+Groceries,260.0,2025-12-04,Weekly groceries
+Food,120.0,2025-12-06,Lunch at cafe
+Entertainment,210.0,2025-12-07,Theater play
+Utilities,165.0,2025-12-09,Electricity bill
+Food,135.0,2025-12-11,Dinner with friends
+Transport,45.0,2025-12-13,Metro pass
+Groceries,295.0,2025-12-14,Monthly groceries
+Entertainment,220.0,2025-12-15,Concert ticket
+Food,125.0,2025-12-17,Lunch with colleagues
+Food,150.0,2025-12-19,Dinner at restaurant
+Transport,65.0,2025-12-20,Taxi fare
+Groceries,310.0,2025-12-21,Weekly groceries
+Entertainment,230.0,2025-12-22,Movie night
+Utilities,170.0,2025-12-23,Water bill
